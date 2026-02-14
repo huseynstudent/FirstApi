@@ -90,7 +90,7 @@ namespace WepApiFirstProject.Controllers
             return Ok("Category deleted successfully");
         }
         [HttpGet]
-        [Route("{id}")] // api/category/5
+        [Route("{id}")]
         public IActionResult GetById(int id)
         {
             var category = _context.Categories.FirstOrDefault(c => c.Id == id);
